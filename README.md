@@ -743,7 +743,7 @@ This project provides a foundation for developing more advanced intelligent ener
 
 GitHub: [https://github.com/pradeep-0808](https://github.com/pradeep-0808)
 
-Deployment link:smart-grid.pradeepgartam.workers.dev
+Deployment-link: https://smart-grid.pradeepgartam.workers.dev
 
 ---
 
